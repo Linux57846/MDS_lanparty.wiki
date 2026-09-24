@@ -8,3 +8,4 @@ Organizador/NEEI<br>
 Jogador<br>
 Staff/Tecnico<br>
 Visitante/Publico geral<br>
+Marca/Parceiria<br>
