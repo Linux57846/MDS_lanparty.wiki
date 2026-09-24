@@ -1,4 +1,4 @@
-# Utilizadores do software
+# Utilizadores do software.
 
 O numero máximo de utilizadores será 5000, equivalente ao numero máximo de inscrições.<br>
 
