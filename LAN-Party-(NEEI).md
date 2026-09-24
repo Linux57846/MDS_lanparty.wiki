@@ -7,5 +7,4 @@ Para tal, o NEEI gostaria de obter um orçamento para o desenvolvimento um siste
 O software deve ainda permitir a consulta dos resultados de cada torneio, em tempo real e após cada torneio.
 
 [Lista de utilizadores](http://www.foodnetwork.com/)
-
-[Lista de funcionalidades](http://www.foodnetwork.com/)to the exemploAula wiki!
+[Lista de funcionalidades](http://www.foodnetwork.com/)
