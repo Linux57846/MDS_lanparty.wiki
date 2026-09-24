@@ -11,5 +11,3 @@ Func. 4: Incricao de jogador: Cada utilizador podera inscrever-se para os jogos.
 Func. 5: Historico de resultados dos jogos: Cada utilizador podera ver os resultado dos jogos que ja decorrerao ou estao a decorrer. (Lista de utilizadores: Alunos, Pessoas extrenas, Organizador/NEEI, Jogador, Staff/Tecnico, Marca/Parceria).
 
 Func. 6: Parcerias/Patrocinios: Cada marca que tiver interesada em fazer parceria podera fazer o seu pedido. (Lista de utilizadores: Marca/Parceria).
-
-Func. 7: 
