@@ -1,3 +1,3 @@
-O software devera gerir inscrições e mostrar as pontuações e resultados dos torneios.<br>
+# funcionalidades que o software oferece aos utilizadores.
 
-Func. 1: 
+Func. 1: Cadastro:
