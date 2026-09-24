@@ -7,3 +7,4 @@ Numero de aluno (ou numero de CC se externo)<br>
 Idade<br>
 Nickname<br>
 pagamento (tag/status)<br>
+torneio inscrito (nome)<br>
