@@ -1,6 +1,6 @@
-O numero máximo de utilizadores será 5000, equivalente ao numero máximo de inscrições.<br>
+# Utilizadores do software
 
-Os utilizadores serão alunos ou mesmo pessoas externas á universidade.<br>
+O numero máximo de utilizadores será 5000, equivalente ao numero máximo de inscrições.<br>
 
 Alunos<br>
 Pessoa externa<br>
