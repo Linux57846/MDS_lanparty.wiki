@@ -8,4 +8,4 @@ O software deve ainda permitir a consulta dos resultados de cada torneio, em tem
 
 [Lista de utilizadores](https://github.com/Linux57846/exemploAula/wiki/Lista-de-utilizadores)<br>
 [Lista de funcionalidades](https://github.com/Linux57846/exemploAula/wiki/Lista-de-funcionalidades)<br>
-[Lista de requisitos](https://github.com/Linux57846/exemploAula/wiki/Lista-de-restricoes)<br>
+[Lista de restricoes](https://github.com/Linux57846/exemploAula/wiki/Lista-de-restricoes)<br>
