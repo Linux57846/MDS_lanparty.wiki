@@ -7,4 +7,5 @@ Para tal, o NEEI gostaria de obter um orçamento para o desenvolvimento um siste
 O software deve ainda permitir a consulta dos resultados de cada torneio, em tempo real e após cada torneio.
 
 [Lista de utilizadores](https://github.com/Linux57846/exemploAula/wiki/Lista-de-utilizadores)<br>
-[Lista de funcionalidades](https://github.com/Linux57846/exemploAula/wiki/Lista-de-funcionalidades)
+[Lista de funcionalidades](https://github.com/Linux57846/exemploAula/wiki/Lista-de-funcionalidades)<br>
+[Lista de utilizadores](https://github.com/Linux57846/exemploAula/wiki/Lista-de-utilizadores)<br>
