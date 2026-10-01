@@ -13,11 +13,11 @@ Finanças:
 Pré-pagamento obrigatório para o processamento da inscrição.
 
 Contas utilizador:
-Maximo possivel criadas, 5000.
-Conforme a tabela já apresentada os seguintes limites:
-| Lugares |  GRUPO   | 
-|-----:|-----------|
-|     1-1000| STAFF|
-|     1000-2000| Docentes   |
-|     2000-3000| Alunos      |
-|     3000-5000| Visitante/Publico     |
+Previstas criadas, 5000. O sistema deve permitir o minimo 5000 inscrições.
+Contas dividas em tiers: The Boss S, Management A, Staff B, Docentes C, Alunos D, Viewers
+
+Segurança do sistema:
+Deve barrar todo accesso exterior ao evento. Evento é transmitido em delayed stream.
+<img width="800" height="532" alt="image" src="https://github.com/user-attachments/assets/47c620f2-a790-4c7f-978d-db2e39b5c700" />
+
+ 
