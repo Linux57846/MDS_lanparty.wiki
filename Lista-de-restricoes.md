@@ -14,4 +14,8 @@ Pré-pagamento obrigatório para o processamento da inscrição.
 
 Contas utilizador:
 Maximo possivel criadas, 5000.
-
+Conforme a tabela já apresentada:
+| Lugares |  GRUPO   | 
+|-----:|-----------|
+|     1-1000| STAFF|
+|     1000-2000| Docentes   |
