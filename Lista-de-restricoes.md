@@ -13,7 +13,7 @@ Finanças:
 Pré-pagamento obrigatório para o processamento da inscrição.
 
 Contas utilizador:
-Previstas criadas, 5000. O sistema deve permitir o minimo 5000 inscrições.
+Previstas e ou criadas, 5000. O sistema deve permitir o minimo 5000 inscrições.
 Contas dividas em tiers: The Boss S, Management A, Staff B, Docentes C, Alunos D, Viewers
 
 Segurança do sistema:
