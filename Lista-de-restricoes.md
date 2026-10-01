@@ -4,6 +4,14 @@ Se a aplicação for web based deve ser compatível com os principais navegadore
 Documentação:
 Deve ser utilizada o informação do repositorio, no planeamento do projecto.
 Versões devem ser mantidas e actualizadas no repo do Github
+Utilizadores devem aceitar "End-User License Agreement" 
 
 Interface Responsiva:
 A aplicação não deve ter lag mais especificamente deve assegurar não existir mais de 500ms.
+
+Finanças:
+Pré-pagamento obrigatório para o processamento da inscrição.
+
+Contas utilizador:
+Maximo possivel criadas, 5000.
+
