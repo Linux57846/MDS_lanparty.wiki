@@ -4,4 +4,4 @@
 
 1.2 - Pagamentos: O sistema deve oferecer um gateway ou outro método para verificar ou actualizar o estado do pagamente. Pago, não-pago ou  em-transf.
 
-1.3 - Lotação: O sistema verificar a totalidade de inscrições e barrar  ditas inscrições em caso de estado de lotação cheio, (por exemplo para concorrentes)
+1.3 - Lotação: O sistema verificar a totalidade de inscrições, para cada tipo de inscricao (jogador, visitante) e nao permitir mais inscrições em caso de estado de lotação cheio.
