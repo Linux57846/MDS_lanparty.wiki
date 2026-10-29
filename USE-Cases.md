@@ -54,3 +54,48 @@ Func. 5: Gestão de Torneios e Resultados em Tempo Real
 Descrição: Permite à organização criar chaves de torneios (brackets), atualizar os scores/resultados durante os jogos e publicá-los para consulta em tempo real.
 
 Utilizadores: Organizador (para gerir/atualizar), Participante, Participante Externo (para consultar).
+
+
+**## 3. Ideias para os Use Cases (Casos de Utilização)**
+Para a nova página de Use Cases na vossa Wiki (e posterior modelação no Visual Paradigm), aqui têm exemplos práticos adaptados ao vosso cenário:
+
+Atores Principais:
+Participante / Participante Externo
+
+Organizador (NEEI)
+
+Principais Use Cases (UC):
+UC01 - Inscrever na LAN Party
+
+Ator: Participante / Participante Externo
+
+Comportamento Normal: O utilizador preenche o formulário de inscrição, o sistema valida os dados, verifica a lotação (limite de 5000) e regista a inscrição. No caso do externo, é gerada uma referência de pagamento.
+
+Comportamento Alternativo: Se o evento já estiver esgotado, o sistema coloca o utilizador numa lista de espera. Se o pagamento do externo expirar, a inscrição é cancelada.
+
+UC02 - Efetuar Pagamento
+
+Ator: Participante Externo
+
+Comportamento Normal: O utilizador seleciona o método de pagamento, insere os dados e o sistema valida a transação, atualizando o estado da inscrição para "Confirmada".
+
+Comportamento Alternativo: O pagamento é recusado pelo banco; o sistema notifica o utilizador para tentar novamente.
+
+UC03 - Inscrever em Torneio
+
+Ator: Participante / Participante Externo (com inscrição validada)
+
+Comportamento Normal: O utilizador escolhe um torneio disponível, submete a equipa ou o seu nome individual e o sistema valida a vaga.
+
+Comportamento Alternativo: O torneio já atingiu o limite máximo de participantes; o sistema rejeita a inscrição.
+
+UC04 - Gerir Torneios e Resultados
+
+Ator: Organizador
+
+Comportamento Normal: O organizador acede ao painel de gestão, cria o torneio, gera os confrontos e insere os resultados das partidas à medida que acontecem, ficando imediatamente visíveis na plataforma em tempo real.
+
+Comportamento Alternativo: O organizador precisa de editar um resultado inserido incorretamente devido a um erro humano ou contestação.
+
+Ações Comuns (Exemplo de Include / Extend):
+Autenticar Utilizador: Um caso de uso comum que é pré-requisito (include) para quase todas as ações (inscrever, pagar, gerir torneios).
