@@ -10,7 +10,7 @@ Desenhar o diagrama de Use Cases usando o Visual Paradigm;
 Exportar o diagrama de Use Cases e adicioná-lo à página de Use Cases
 
 
-**1. Identificação de Atores (Utilizadores do Sistema)**
+## **1. Identificação de Atores (Utilizadores do Sistema)**
 Pensem em quem vai interagir diretamente com o sistema da LAN Party:
 
 Participante / Aluno: Inscreve-se no evento, inscreve-se em torneios, consulta os resultados.
