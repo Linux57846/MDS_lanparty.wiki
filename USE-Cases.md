@@ -56,7 +56,7 @@ Descrição: Permite à organização criar chaves de torneios (brackets), atual
 Utilizadores: Organizador (para gerir/atualizar), Participante, Participante Externo (para consultar).
 
 
-**## 3. Ideias para os Use Cases (Casos de Utilização)**
+## 3. Ideias para os Use Cases (Casos de Utilização)
 Para a nova página de Use Cases na vossa Wiki (e posterior modelação no Visual Paradigm), aqui têm exemplos práticos adaptados ao vosso cenário:
 
 Atores Principais:
