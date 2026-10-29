@@ -25,31 +25,31 @@ Pensem em quem vai interagir diretamente com o sistema da LAN Party:
 ## **2. Identificação de Funcionalidades (Exemplo para a "Lista de Funcionalidades")**
 Cada funcionalidade deve ter um identificador único, uma breve descrição e os utilizadores associados (conforme pedido no ponto 10 do vosso enunciado):
 
-Func. 1: Registo e Autenticação de Utilizador
+Func. 1: **Registo e Autenticação de Utilizador**
 
 Descrição: Permite aos utilizadores criarem uma conta na plataforma utilizando o email (institucional ou pessoal) e iniciarem sessão.
 
 Utilizadores: Participante, Participante Externo, Organizador, Administrador.
 
-Func. 2: Gestão de Inscrições na LAN Party
+Func. 2: **Gestão de Inscrições na LAN Party**
 
 Descrição: Permite aos participantes preencherem os dados para garantir o seu lugar no evento (limitado a cerca de 5000 inscrições).
 
 Utilizadores: Participante, Participante Externo.
 
-Func. 3: Processamento de Pagamentos
+Func. 3: **Processamento de Pagamentos**
 
 Descrição: Permite aos participantes externos efetuarem o pagamento da taxa de inscrição de forma segura através do sistema.
 
 Utilizadores: Participante Externo.
 
-Func. 4: Inscrição em Torneios
+Func. 4: **Inscrição em Torneios**
 
 Descrição: Permite aos participantes inscritos no evento candidatarem-se aos diferentes torneios de eSports/jogos disponíveis.
 
 Utilizadores: Participante, Participante Externo.
 
-Func. 5: Gestão de Torneios e Resultados em Tempo Real
+Func. 5: **Gestão de Torneios e Resultados em Tempo Real**
 
 Descrição: Permite à organização criar chaves de torneios (brackets), atualizar os scores/resultados durante os jogos e publicá-los para consulta em tempo real.
 
