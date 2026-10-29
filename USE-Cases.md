@@ -11,7 +11,7 @@ Exportar o diagrama de Use Cases e adicioná-lo à página de Use Cases
 
 
 ## **1. Identificação de Atores (Utilizadores do Sistema)**
-Pensem em quem vai interagir diretamente com o sistema da LAN Party:
+Quem vai interagir diretamente com o sistema da LAN Party:
 
 **Participante / Aluno**: Inscreve-se no evento, inscreve-se em torneios, consulta os resultados.
 
@@ -23,7 +23,7 @@ Pensem em quem vai interagir diretamente com o sistema da LAN Party:
 
 
 ## **2. Identificação de Funcionalidades (Exemplo para a "Lista de Funcionalidades")**
-Cada funcionalidade deve ter um identificador único, uma breve descrição e os utilizadores associados (conforme pedido no ponto 10 do vosso enunciado):
+Cada funcionalidade deve ter um identificador único, uma breve descrição e os utilizadores associados.
 
 Func. 1: **Registo e Autenticação de Utilizador**
 
