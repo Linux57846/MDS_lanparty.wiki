@@ -8,6 +8,8 @@ Descrever o comportamento "normal"
 Descrever o comportamento "alternativo";
 Desenhar o diagrama de Use Cases usando o Visual Paradigm;
 Exportar o diagrama de Use Cases e adicioná-lo à página de Use Cases
+<img width="870" height="487" alt="LanParty" src="https://github.com/user-attachments/assets/c46474f7-8189-477a-918c-90a30d72f651" />
+<img width="870" height="487" alt="LanParty" src="https://github.com/user-attachments/assets/c4a50071-5523-464f-b727-800910f2fede" />
 
 
 ## **1. Identificação de Atores (Utilizadores do Sistema)**
