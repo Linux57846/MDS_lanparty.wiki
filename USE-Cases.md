@@ -22,7 +22,7 @@ Organizador (NEEI): Gere as inscrições, valida pagamentos de externos, gere os
 Administrador do Sistema: Gere contas, permissões e a configuração geral da plataforma.
 
 
-2. Identificação de Funcionalidades (Exemplo para a "Lista de Funcionalidades")
+## **2. Identificação de Funcionalidades (Exemplo para a "Lista de Funcionalidades")**
 Cada funcionalidade deve ter um identificador único, uma breve descrição e os utilizadores associados (conforme pedido no ponto 10 do vosso enunciado):
 
 Func. 1: Registo e Autenticação de Utilizador
